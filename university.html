@@ -33,8 +33,7 @@ a{color:inherit;text-decoration:none}
 .uni-title{position:relative;z-index:1;font-family:'Orbitron',sans-serif;font-weight:900;letter-spacing:2px;font-size:clamp(20px,4.4vw,52px);white-space:nowrap;color:var(--gold);text-shadow:0 0 30px rgba(251,191,36,.4);margin-bottom:18px}
 .uni-disclaimer{position:relative;z-index:1;max-width:760px;margin:0 auto 40px;font-size:12.5px;color:var(--gray);line-height:1.7;font-style:italic}
 
-.nav-tiles{position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;max-width:1100px;margin:0 auto}
-@media(max-width:900px){.nav-tiles{grid-template-columns:repeat(3,1fr)}}
+.nav-tiles{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1100px;margin:0 auto}
 @media(max-width:560px){.nav-tiles{grid-template-columns:repeat(2,1fr)}}
 .nav-tile{display:flex;align-items:center;justify-content:center;text-align:center;padding:20px 14px;border-radius:10px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1608;font-weight:800;font-family:'Orbitron',sans-serif;font-size:12px;letter-spacing:.5px;text-transform:uppercase;box-shadow:0 8px 24px rgba(251,191,36,.25);transition:.3s;cursor:pointer;line-height:1.4;min-height:70px}
 .nav-tile:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(251,191,36,.4)}
@@ -107,6 +106,7 @@ a{color:inherit;text-decoration:none}
     <div class="nav-tile" onclick="location.href='ceuta.html'" id="tile-ceuta">Campus de Ceuta</div>
     <div class="nav-tile" onclick="location.href='caraibian.html'" id="tile-caribbean">Caribbean Campus</div>
     <div class="nav-tile" onclick="location.href='library.html'" id="tile-library">Library</div>
+    <div class="nav-tile" onclick="location.href='timeline.html'" id="tile-timeline">Timeline</div>
   </div>
 
   <div class="lib-divider"></div>
@@ -185,7 +185,7 @@ const dict = {
 en:{
   returnHub:"⬅ Return to Hub",
   disclaimer:"Monkeys University of Gibraltar (MUoG) is an independent educational and entertainment project created as part of the G-ROCK universe and is not a government institution, public authority, or officially accredited university.",
-  tileHistory:"History of University", tileFaculties:"Faculties", tileCeuta:"Campus de Ceuta", tileCaribbean:"Caribbean Campus", tileLibrary:"Library",
+  tileHistory:"History of University", tileFaculties:"Faculties", tileCeuta:"Campus de Ceuta", tileCaribbean:"Caribbean Campus", tileLibrary:"Library", tileTimeline:"Timeline",
   historyTitle:"UNIVERSITY HISTORY",
   h1Date:"01 JANUARY 1964", h1Name:"MONKEYS COLLEGE OF GIBRALTAR", h1Action:"FOUNDED BY PROFESSOR SUGRIVA",
   h1Desc:"The first institutional layer of the MUoG line, established as a focused academic node for research, cultural formation and early narrative systems.",
@@ -209,7 +209,7 @@ en:{
 pl:{
   returnHub:"⬅ Powrót do Huba",
   disclaimer:"Monkeys University of Gibraltar (MUoG) jest niezależnym projektem edukacyjno-rozrywkowym stworzonym w ramach uniwersum G-ROCK i nie jest instytucją rządową, organem publicznym ani oficjalnie akredytowaną uczelnią.",
-  tileHistory:"Historia Uniwersytetu", tileFaculties:"Fakultety", tileCeuta:"Campus de Ceuta", tileCaribbean:"Kampus Karaibski", tileLibrary:"Biblioteka",
+  tileHistory:"Historia Uniwersytetu", tileFaculties:"Fakultety", tileCeuta:"Campus de Ceuta", tileCaribbean:"Kampus Karaibski", tileLibrary:"Biblioteka", tileTimeline:"Oś czasu",
   historyTitle:"HISTORIA UNIWERSYTETU",
   h1Date:"01 STYCZNIA 1964", h1Name:"MONKEYS COLLEGE OF GIBRALTAR", h1Action:"ZAŁOŻONY PRZEZ PROFESSOR SUGRIVA",
   h1Desc:"Pierwsza warstwa instytucjonalna linii MUoG, utworzona jako wyspecjalizowany węzeł akademicki dla badań, formacji kulturowej i wczesnych systemów narracyjnych.",
@@ -233,7 +233,7 @@ pl:{
 es:{
   returnHub:"⬅ Volver al Hub",
   disclaimer:"Monkeys University of Gibraltar (MUoG) es un proyecto educativo y de entretenimiento independiente creado como parte del universo G-ROCK y no es una institución gubernamental, un organismo público ni una universidad oficialmente acreditada.",
-  tileHistory:"Historia de la Universidad", tileFaculties:"Facultades", tileCeuta:"Campus de Ceuta", tileCaribbean:"Campus del Caribe", tileLibrary:"Biblioteca",
+  tileHistory:"Historia de la Universidad", tileFaculties:"Facultades", tileCeuta:"Campus de Ceuta", tileCaribbean:"Campus del Caribe", tileLibrary:"Biblioteca", tileTimeline:"Cronología",
   historyTitle:"HISTORIA DE LA UNIVERSIDAD",
   h1Date:"01 DE ENERO DE 1964", h1Name:"MONKEYS COLLEGE OF GIBRALTAR", h1Action:"FUNDADO POR PROFESSOR SUGRIVA",
   h1Desc:"La primera capa institucional de la línea MUoG, creada como un nodo académico enfocado en la investigación, la formación cultural y los primeros sistemas narrativos.",
@@ -257,7 +257,7 @@ es:{
 fr:{
   returnHub:"⬅ Retour au Hub",
   disclaimer:"Monkeys University of Gibraltar (MUoG) est un projet éducatif et de divertissement indépendant créé dans le cadre de l'univers G-ROCK et n'est ni une institution gouvernementale, ni un organisme public, ni une université officiellement accréditée.",
-  tileHistory:"Histoire de l'Université", tileFaculties:"Facultés", tileCeuta:"Campus de Ceuta", tileCaribbean:"Campus des Caraïbes", tileLibrary:"Bibliothèque",
+  tileHistory:"Histoire de l'Université", tileFaculties:"Facultés", tileCeuta:"Campus de Ceuta", tileCaribbean:"Campus des Caraïbes", tileLibrary:"Bibliothèque", tileTimeline:"Chronologie",
   historyTitle:"HISTOIRE DE L'UNIVERSITÉ",
   h1Date:"01 JANVIER 1964", h1Name:"MONKEYS COLLEGE OF GIBRALTAR", h1Action:"FONDÉ PAR PROFESSOR SUGRIVA",
   h1Desc:"La première couche institutionnelle de la ligne MUoG, créée comme un nœud académique centré sur la recherche, la formation culturelle et les premiers systèmes narratifs.",
@@ -281,7 +281,7 @@ fr:{
 ru:{
   returnHub:"⬅ Вернуться в Хаб",
   disclaimer:"Monkeys University of Gibraltar (MUoG) — независимый образовательно-развлекательный проект, созданный в рамках вселенной G-ROCK, не являющийся государственным учреждением, органом публичной власти или официально аккредитованным университетом.",
-  tileHistory:"История Университета", tileFaculties:"Факультеты", tileCeuta:"Campus de Ceuta", tileCaribbean:"Карибский Кампус", tileLibrary:"Библиотека",
+  tileHistory:"История Университета", tileFaculties:"Факультеты", tileCeuta:"Campus de Ceuta", tileCaribbean:"Карибский Кампус", tileLibrary:"Библиотека", tileTimeline:"Хронология",
   historyTitle:"ИСТОРИЯ УНИВЕРСИТЕТА",
   h1Date:"01 ЯНВАРЯ 1964", h1Name:"MONKEYS COLLEGE OF GIBRALTAR", h1Action:"ОСНОВАН PROFESSOR SUGRIVA",
   h1Desc:"Первая институциональная ступень линии MUoG, созданная как специализированный академический узел для исследований, культурного формирования и ранних нарративных систем.",
@@ -305,7 +305,7 @@ ru:{
 nl:{
   returnHub:"⬅ Terug naar Hub",
   disclaimer:"Monkeys University of Gibraltar (MUoG) is een onafhankelijk educatief en entertainmentproject dat is gemaakt als onderdeel van het G-ROCK-universum en is geen overheidsinstelling, publiek orgaan of officieel geaccrediteerde universiteit.",
-  tileHistory:"Geschiedenis van de Universiteit", tileFaculties:"Faculteiten", tileCeuta:"Campus de Ceuta", tileCaribbean:"Caribische Campus", tileLibrary:"Bibliotheek",
+  tileHistory:"Geschiedenis van de Universiteit", tileFaculties:"Faculteiten", tileCeuta:"Campus de Ceuta", tileCaribbean:"Caribische Campus", tileLibrary:"Bibliotheek", tileTimeline:"Tijdlijn",
   historyTitle:"UNIVERSITEITSGESCHIEDENIS",
   h1Date:"01 JANUARI 1964", h1Name:"MONKEYS COLLEGE OF GIBRALTAR", h1Action:"OPGERICHT DOOR PROFESSOR SUGRIVA",
   h1Desc:"De eerste institutionele laag van de MUoG-lijn, opgezet als een gerichte academische knoop voor onderzoek, culturele vorming en vroege narratieve systemen.",
@@ -340,6 +340,7 @@ function applyLang(lang){
   setText('tile-ceuta', t.tileCeuta);
   setText('tile-caribbean', t.tileCaribbean);
   setText('tile-library', t.tileLibrary);
+  setText('tile-timeline', t.tileTimeline);
 
   setText('history-title', t.historyTitle);
   setText('h1-date', t.h1Date); setText('h1-name', t.h1Name); setText('h1-action', t.h1Action); setText('h1-desc', t.h1Desc);
