@@ -1064,8 +1064,10 @@ function printLogs(lang) {
 
 function setLang(lang){
   currentLang = lang;
+  try{ localStorage.setItem('grock_lang', lang); }catch(e){}
   document.querySelectorAll(".lang a").forEach(el => el.classList.remove("active"));
   document.getElementById("lang-" + lang).classList.add("active");
+  document.documentElement.lang = lang;
 
   const matrix = {
     en: {
@@ -1509,10 +1511,12 @@ function setLang(lang){
 }
 
 window.onload = function() {
-  setLang('en');
+  let saved = 'en';
+  try{ saved = localStorage.getItem('grock_lang') || 'en'; }catch(e){}
+  if(!logs[saved]) saved = 'en';
+  setLang(saved);
 };
 </script>
 
 </body>
-  </html>
-
+</html>
