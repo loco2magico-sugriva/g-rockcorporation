@@ -675,8 +675,12 @@ header{
 .lang a.on:hover{background:var(--brass1);color:#040302;text-shadow:none;}
 @media (max-width:720px){
   header{padding:12px 14px;}
-  .lang{justify-content:center;gap:8px;}
-  .lang a{padding:8px 11px;font-size:11px;}
+  .lang{justify-content:space-between;gap:8px;}
+  .lang a{padding:8px 9px;font-size:11px;}
+  /* row 1: six languages; row 2: RETURN TO HUB, TIMELINE, INFO */
+  .lang a:not(.hub):not(.nav){order:1;}
+  .lang::after{content:"";order:2;flex-basis:100%;height:0;}
+  .lang a.hub,.lang a.nav{order:3;}
 }
 
 .grid{
