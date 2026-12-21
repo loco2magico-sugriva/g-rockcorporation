@@ -3,7 +3,69 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>G-Rock Corporation // Global Network Hub</title>
+<title>G-ROCK CORPORATION — Official Website</title>
+
+<!-- ================= SEO ================= -->
+<meta name="description" content="G-ROCK CORPORATION — the official website of an independent creative project by Marcin Ekiert. Inspired by Real Experiences. Built into a Wider Universe.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Marcin Ekiert">
+<meta name="application-name" content="G-ROCK CORPORATION">
+<link rel="canonical" href="https://grockcorporation.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="G-ROCK CORPORATION">
+<meta property="og:title" content="G-ROCK CORPORATION — Official Website">
+<meta property="og:description" content="Inspired by Real Experiences. Built into a Wider Universe.">
+<meta property="og:url" content="https://grockcorporation.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="G-ROCK CORPORATION — Official Website">
+<meta name="twitter:description" content="Inspired by Real Experiences. Built into a Wider Universe.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://grockcorporation.com/#website",
+      "url": "https://grockcorporation.com/",
+      "name": "G-ROCK CORPORATION",
+      "alternateName": ["G-Rock Corporation", "G-ROCK"],
+      "description": "Official website of G-ROCK CORPORATION, an independent creative project by Marcin Ekiert.",
+      "inLanguage": ["en", "pl", "es", "fr", "ru", "nl"],
+      "publisher": { "@id": "https://grockcorporation.com/#organization" },
+      "creator": { "@id": "https://grockcorporation.com/#person" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://grockcorporation.com/#organization",
+      "name": "G-ROCK CORPORATION",
+      "alternateName": ["G-Rock Corporation", "G-ROCK"],
+      "url": "https://grockcorporation.com/",
+      "slogan": "Inspired by Real Experiences. Built into a Wider Universe.",
+      "description": "G-ROCK CORPORATION is an independent creative project created by Marcin Ekiert.",
+      "founder": { "@id": "https://grockcorporation.com/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://grockcorporation.com/#person",
+      "name": "Marcin Ekiert",
+      "url": "https://grockcorporation.com/",
+      "jobTitle": "Creator and Owner of G-ROCK CORPORATION"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://grockcorporation.com/#webpage",
+      "url": "https://grockcorporation.com/",
+      "name": "G-ROCK CORPORATION — Official Website",
+      "isPartOf": { "@id": "https://grockcorporation.com/#website" },
+      "about": { "@id": "https://grockcorporation.com/#organization" }
+    }
+  ]
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -561,20 +623,19 @@ main.active{display:block;animation:show 1s cubic-bezier(.4,0,.2,1) forwards;}
 
 header{
   display:flex;
-  justify-content:space-between;
+  justify-content:flex-end;
   align-items:center;
   padding:19px 50px;
   background:#0f0d07;
   border-bottom:1px solid #2e2612;
   box-shadow:0 6px 25px rgba(0,0,0,.6);
 }
-header b{
-  font-family:'Orbitron', sans-serif;
-  color:#fff;
-  letter-spacing:3px;
-  text-transform:uppercase;
-  font-size:15px;
-  text-shadow:0 0 10px rgba(212,175,55,.3);
+.lang{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+  align-items:center;
+  row-gap:8px;
 }
 .lang a{
   margin-left:20px;
@@ -586,6 +647,7 @@ header b{
   text-decoration:none;
   border-bottom:1px solid transparent;
   padding-bottom:2px;
+  white-space:nowrap;
 }
 .lang a.on, .lang a:hover{
   color:var(--brass1);
@@ -602,6 +664,21 @@ header b{
   color:#fff;
   border-bottom:1px solid #fff;
   text-shadow:0 0 8px rgba(255,224,138,.6);
+}
+/* TIMELINE | INFO — separated from the language switches */
+.lang a.nav-first{
+  margin-left:24px;
+  padding-left:20px;
+  border-left:1px solid #3d3319;
+}
+.lang a.nav{
+  letter-spacing:1px;
+}
+@media (max-width:720px){
+  header{padding:12px 14px;}
+  .lang a{margin-left:12px;font-size:11px;}
+  .lang a.hub{margin-right:0;padding-right:12px;}
+  .lang a.nav-first{margin-left:14px;padding-left:12px;}
 }
 
 .grid{
@@ -850,7 +927,6 @@ h3{
 <!-- MAIN OPERATIONAL BASE -->
 <main id="main">
 <header>
-<b>G-Rock Corporation // Global Management Core</b>
 <div class="lang" id="headerLang">
 <a class="hub" onclick="returnToHub()">⌂ RETURN TO HUB</a>
 <a onclick="setLang('en')">EN</a>
@@ -859,6 +935,8 @@ h3{
 <a onclick="setLang('fr')">FR</a>
 <a onclick="setLang('ru')">RU</a>
 <a onclick="setLang('nl')">NL</a>
+<a class="nav nav-first" href="timeline.html">TIMELINE</a>
+<a class="nav" href="info.html">INFO</a>
 </div>
 </header>
 
