@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>G-ROCK CORPORATION — Official Website</title>
+<meta name="claude:search" content="Home page of G-ROCK CORPORATION, an independent creative project by Marcin Ekiert. It opens with a cinematic intro and a language choice, then a hub of eight tiles linking to sections such as the archive, library and world map. Dark and gold sci-fi look with Matrix-style rain.">
 
 <!-- ================= SEO ================= -->
 <meta name="description" content="G-ROCK CORPORATION — the official website of an independent creative project by Marcin Ekiert. Inspired by Real Experiences. Built into a Wider Universe.">
@@ -673,12 +674,40 @@ header{
   box-shadow:0 0 16px rgba(255,224,138,.55), inset 0 0 10px rgba(255,224,138,.15);
 }
 .lang a.on:hover{background:var(--brass1);color:#040302;text-shadow:none;}
+/* six languages merged into one long bar */
+.langs{
+  display:flex;
+  flex:0 0 auto;
+  overflow:hidden;
+  border:1px solid rgba(212,175,55,.55);
+  border-radius:8px;
+  background:rgba(212,175,55,.10);
+  box-shadow:0 0 10px rgba(212,175,55,.22), inset 0 0 8px rgba(212,175,55,.08);
+}
+.lang .langs a{
+  flex:0 0 auto;
+  border:0;
+  border-left:1px solid rgba(212,175,55,.3);
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+.lang .langs a:first-child{border-left:0;}
+.lang .langs a:hover{background:var(--brass1);color:#040302;text-shadow:none;box-shadow:none;}
+.lang .langs a.on{background:rgba(212,175,55,.3);color:#fff;text-shadow:0 0 10px rgba(255,224,138,.8);box-shadow:inset 0 0 12px rgba(255,224,138,.25);}
+.lang .langs a.on:hover{background:var(--brass1);color:#040302;text-shadow:none;}
+/* two lines on every screen: row 1 = language bar, row 2 = RETURN TO HUB, TIMELINE, INFO */
+.langs{order:1;flex:0 0 100%;}
+.lang .langs a{flex:1 1 0;}
+.lang::after{content:"";order:2;flex-basis:100%;height:0;}
+.lang a.hub,.lang a.nav{order:3;flex:1 1 0;}
 @media (max-width:720px){
   header{padding:12px 14px;}
   .lang{justify-content:space-between;gap:8px;}
   .lang a{padding:8px 9px;font-size:11px;}
   /* row 1: six languages; row 2: RETURN TO HUB, TIMELINE, INFO */
-  .lang a:not(.hub):not(.nav){order:1;}
+  .langs{order:1;flex:0 0 100%;}
+  .lang .langs a{flex:1 1 0;}
   .lang::after{content:"";order:2;flex-basis:100%;height:0;}
   .lang a.hub,.lang a.nav{order:3;}
 }
@@ -931,12 +960,14 @@ h3{
 <header>
 <div class="lang" id="headerLang">
 <a class="hub" onclick="returnToHub()">⌂ RETURN TO HUB</a>
+<div class="langs">
 <a onclick="setLang('en')">EN</a>
 <a onclick="setLang('pl')">PL</a>
 <a onclick="setLang('es')">ES</a>
 <a onclick="setLang('fr')">FR</a>
 <a onclick="setLang('ru')">RU</a>
 <a onclick="setLang('nl')">NL</a>
+</div>
 <a class="nav nav-first" href="timeline.html">TIMELINE</a>
 <a class="nav" href="info.html">INFO</a>
 </div>
